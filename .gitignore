@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# per-machine runtime files
+settings.json
+soundbar.log
+soundbar.log.old
+error.log
+keepalive.wav
+.tray.lock

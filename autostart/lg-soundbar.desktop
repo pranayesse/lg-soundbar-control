@@ -1,0 +1,7 @@
+[Desktop Entry]
+# Copy to ~/.config/autostart/ and fix the path below.
+Type=Application
+Name=LG Soundbar
+Comment=Tray control for an LG Wi-Fi soundbar
+Exec=python3 /home/YOU/lg-soundbar-control/lg_soundbar.py tray
+X-GNOME-Autostart-enabled=true

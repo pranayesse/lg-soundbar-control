@@ -1,0 +1,5 @@
+temescal>=0.5
+pycryptodome>=3.10
+# tray app only
+pystray>=0.19
+pillow>=9.0
